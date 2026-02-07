@@ -1,4 +1,4 @@
-# Temperature Converter 🎲
+# Dice Roller 🎲
 
 A simple interactive JavaScript project that lets users choose how many dice to roll and generates random dice results using DOM manipulation.
 
